@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sri Lanka Holiday Calendar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Work+Sans:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="stars"></canvas>
+    <button
+      class="theme-toggle"
+      id="themeToggle"
+      type="button"
+      aria-label="Toggle dark mode"
+    >
+      Light
+    </button>
+
+    <section class="topBody">
+      <div class="heading">Sri Lanka · Holiday Calendar</div>
+
+      <div class="moon">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="moonGlow" cx="50%" cy="45%" r="60%">
+              <stop offset="0%" stop-color="#F3EAD8" />
+              <stop offset="55%" stop-color="#D9A441" />
+              <stop offset="100%" stop-color="#D9A441" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <circle
+            cx="100"
+            cy="100"
+            r="90"
+            fill="url(#moonGlow)"
+            opacity="0.35"
+          />
+          <circle cx="100" cy="100" r="58" fill="#F3EAD8" />
+          <circle cx="122" cy="88" r="58" fill="#14132B" />
+        </svg>
+      </div>
+
+      <h1>Festivals of Sri Lanka</h1>
+      <p class="sub">
+        A living countdown to the lights, drums, prayers, feasts, and
+        processions that shape Sri Lanka's year - guided by the sun, the moon,
+        and many traditions.
+      </p>
+
+      <div class="nextUp" id="nextUp">
+        <div class="label">Next on the calendar</div>
+        <div class="name" id="nextUpName">Loading...</div>
+        <div class="timer" id="nextUpTimer"></div>
+      </div>
+
+      <div class="divider">
+        <span class="rule"></span> Scroll for the holiday calendar
+        <span class="rule flip"></span>
+      </div>
+    </section>
+
+    <div class="body">
+      <h2>Public Holidays and Festivals</h2>
+      <p>
+        Balance of 2026, plus 2027, 2028, 2029, and 2030. Later years should be
+        confirmed when official gazettes are released.
+      </p>
+    </div>
+
+    <div class="filters" id="filters">
+      <button class="filter-btn active" type="button" data-filter="all">
+        All
+      </button>
+      <button class="filter-btn" type="button" data-filter="public">
+        Public Holidays
+      </button>
+
+      <button class="filter-btn" type="button" data-filter="poya">
+        All Poya Days
+      </button>
+      <button class="filter-btn" type="button" data-filter="major-poya">
+        Major Poya
+      </button>
+      <button class="filter-btn" type="button" data-filter="monthly-poya">
+        Monthly Poya
+      </button>
+      <button class="filter-btn" type="button" data-filter="vesak-poson">
+        Vesak / Poson
+      </button>
+
+      <button class="filter-btn" type="button" data-filter="buddhist">
+        Buddhist
+      </button>
+      <button class="filter-btn" type="button" data-filter="islamic">
+        Islamic
+      </button>
+      <button class="filter-btn" type="button" data-filter="christian">
+        Christian
+      </button>
+      <button class="filter-btn" type="button" data-filter="hindu">
+        Hindu / Tamil
+      </button>
+      <button class="filter-btn" type="button" data-filter="national">
+        National
+      </button>
+    </div>
+
+    <div class="grid" id="grid"></div>
+
+    <footer>
+      Made for Sri Lanka's festival calendar · Countdown runs locally in your
+      browser · 
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
