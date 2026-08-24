@@ -411,22 +411,24 @@ footer .heart {
 @media (max-width: 640px) {
   .topBody {
     min-height: 86vh;
-    padding-top: 72px;
+    padding-top: 90px;
   }
 
   .heading {
-    left: 50%;
-    transform: translateX(-50%);
-    width: max-content;
+    top: 22px;
+    left: 16px;
+    width: calc(100% - 120px);
+    text-align: left;
+    white-space: nowrap;
+    font-size: 0.65rem;
   }
 
-  .nextUp .timer,
-  .timer-row {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .grid {
-    grid-template-columns: 1fr;
+  .theme-toggle {
+    top: 16px;
+    right: 14px;
+    min-width: 76px;
+    height: 34px;
+    font-size: 0.7rem;
   }
 }
 
